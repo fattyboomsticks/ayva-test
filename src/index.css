@@ -8,9 +8,9 @@ html {
 
 body {
   margin: 0;
-  background: #faf9f6;
+  background: #f5f4f1;
   color: #141311;
-  font-family: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+  font-family: "Space Grotesk", Inter, system-ui, sans-serif;
   text-rendering: optimizeLegibility;
 }
 
@@ -19,39 +19,64 @@ body {
   color: #fff;
 }
 
+:focus-visible {
+  outline: 2px solid #c45a28;
+  outline-offset: 3px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 }
 
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: wealthra-marquee 42s linear infinite;
+.glass {
+  background: rgba(255, 255, 255, 0.74);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  box-shadow:
+    0 12px 40px rgba(22, 20, 18, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.62);
 }
 
-.marquee-track:hover {
-  animation-play-state: paused;
+.glass.is-dark {
+  background: rgba(255, 255, 255, 0.82);
 }
 
-@keyframes wealthra-marquee {
+@keyframes grow {
   from {
-    transform: translateX(0);
+    transform: scaleX(0);
   }
   to {
-    transform: translateX(-50%);
+    transform: scaleX(1);
   }
+}
+
+.beat-bar {
+  transform-origin: left center;
+  animation: grow 7s linear forwards;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.beat-rise {
+  animation: rise 0.45s ease;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .marquee-track {
+  .beat-bar,
+  .beat-rise {
     animation: none;
-    width: auto;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.5rem;
-    padding-inline: 1.5rem;
   }
 }
 
@@ -64,11 +89,11 @@ body {
 .clay-word {
   display: block;
   margin: 0;
-  padding: 0;
+  font-family: Syne, sans-serif;
   font-weight: 800;
-  font-size: 18.15cqi;
-  line-height: 0.76;
-  letter-spacing: -0.06em;
+  font-size: 10.2cqi;
+  line-height: 0.8;
+  letter-spacing: -0.045em;
   text-align: center;
   white-space: nowrap;
   background-size: cover;

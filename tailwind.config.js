@@ -4,17 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
+        paper: "#F5F4F1",
         canvas: "#FAF9F6",
         ink: "#141311",
         orange: "#C45A28",
-        eucalyptus: "#1F6B4A",
+        eucalyptus: "#1F4D38",
         mist: "#6F6A64",
-        line: "#E4E1DA",
+        line: "#E4E0D8",
         footer: "#161412",
-        pine: "#1B1E1B",
       },
       fontFamily: {
-        sans: ['"Plus Jakarta Sans Variable"', "Plus Jakarta Sans", "Inter", "system-ui", "sans-serif"],
+        sans: ['"Space Grotesk"', "Inter", "system-ui", "sans-serif"],
+        display: ["Syne", "Inter", "system-ui", "sans-serif"],
       },
     },
   },
