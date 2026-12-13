@@ -4,23 +4,17 @@ export default {
   theme: {
     extend: {
       colors: {
-        linen: "#F5EFE4",
-        paper: "#EFE7D8",
-        sand: "#E7DCC8",
-        ink: "#1E1B18",
-        moss: "#4A5D4E",
-        ochre: "#C45A28",
-        clay: "#7A3418",
-        terracotta: "#8E4630",
-        stone: "#6B6258",
+        canvas: "#FAF9F6",
+        ink: "#141311",
+        orange: "#C45A28",
+        eucalyptus: "#1F6B4A",
+        mist: "#6F6A64",
+        line: "#E4E1DA",
+        footer: "#161412",
+        pine: "#1B1E1B",
       },
       fontFamily: {
-        serif: ['"Fraunces Variable"', "Fraunces", "Iowan Old Style", "Palatino Linotype", "Palatino", "serif"],
-        sans: ['"Outfit Variable"', "Outfit", "Avenir Next", "Segoe UI", "sans-serif"],
-        display: ["Anton", "Impact", "Haettenschweiler", "sans-serif"],
-      },
-      boxShadow: {
-        plate: "0 24px 60px rgba(48, 32, 18, 0.14)",
+        sans: ['"Plus Jakarta Sans Variable"', "Plus Jakarta Sans", "Inter", "system-ui", "sans-serif"],
       },
     },
   },

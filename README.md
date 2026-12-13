@@ -20,14 +20,11 @@ Pushing to `main` runs [`.github/workflows/deploy-pages.yml`](.github/workflows/
 
 ## Photographs
 
-Bundled in `public/images/` from Wikimedia Commons. Each is CC BY-SA 4.0. Credits are repeated in the page footer.
+Bundled in `public/images/` from Wikimedia Commons. Credits are repeated in the page footer.
 
-| Place | Maker | File |
-| --- | --- | --- |
-| Uluṟu | Dietmar Rabich | [3688](https://commons.wikimedia.org/wiki/File:Petermann_Ranges_(AU),_Uluru-Kata_Tjuta_National_Park,_Uluru_--_2019_--_3688.jpg) |
-| Trawool, Victoria | LBM1948 | [Victoria State 4](https://commons.wikimedia.org/wiki/File:Victoria_State_4.jpg) |
-| Twelve Apostles | Dietmar Rabich | [1043](https://commons.wikimedia.org/wiki/File:Princetown_(AU),_Port_Campbell_National_Park,_Twelve_Apostles_--_2019_--_1043.jpg) |
-| Dales Gorge, Karijini | Gypsy Denise | [Dales Gorge](https://commons.wikimedia.org/wiki/File:Karijini_National_Park,_Pilbara_Region,_Western_Australia,_Dales_Gorge_02.jpg) |
-| Lake Gairdner | Sklewis51 | [Lake Gairdner, SA](https://commons.wikimedia.org/wiki/File:Lake_Gairdner,_SA.jpg) |
-
-The Trawool coordinate shown on the page is the locality. That photograph is captioned Trawool and does not carry GPS. The other coordinates are rounded from each file’s embedded GPS.
+| Use | Maker | Licence | File |
+| --- | --- | --- | --- |
+| Hero, Uluṟu | Dietmar Rabich | CC BY-SA 4.0 | [3688](https://commons.wikimedia.org/wiki/File:Petermann_Ranges_(AU),_Uluru-Kata_Tjuta_National_Park,_Uluru_--_2019_--_3688.jpg) |
+| Control, Trawool | LBM1948 | CC BY-SA 4.0 | [Victoria State 4](https://commons.wikimedia.org/wiki/File:Victoria_State_4.jpg) |
+| Position, Dales Gorge | Gypsy Denise | CC BY-SA 4.0 | [Dales Gorge](https://commons.wikimedia.org/wiki/File:Karijini_National_Park,_Pilbara_Region,_Western_Australia,_Dales_Gorge_02.jpg) |
+| Footer wordmark, drought-cracked soil | CSIRO | CC BY 3.0 | [ScienceImage 607](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_607_Effects_of_Drought_on_the_Soil.jpg) |

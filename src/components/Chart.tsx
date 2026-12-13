@@ -47,20 +47,10 @@ export function TrajectoryChart({ points, compact = false }: { points: SeriesPoi
     <figure className={compact ? "" : "space-y-2"}>
       <svg viewBox={`0 0 ${W} ${H}`} className="h-auto w-full" role="img" aria-label={label}>
         <path d={area} fill="#C45A28" opacity="0.16" />
-        {split > 0 && (
-          <rect
-            x={x(split)}
-            y={PAD.t}
-            width={x(points.length - 1) - x(split)}
-            height={innerH}
-            fill="#E7DCC8"
-            opacity="0.45"
-          />
-        )}
         <path
           d={actualLine}
           fill="none"
-          stroke="#7A3418"
+          stroke="#141311"
           strokeWidth="2.4"
           strokeLinejoin="round"
           strokeLinecap="round"
@@ -72,7 +62,7 @@ export function TrajectoryChart({ points, compact = false }: { points: SeriesPoi
         <path
           d={futureLine}
           fill="none"
-          stroke="#7A3418"
+          stroke="#6F6A64"
           strokeWidth="2.2"
           strokeDasharray="5 4"
           strokeLinejoin="round"
@@ -81,7 +71,7 @@ export function TrajectoryChart({ points, compact = false }: { points: SeriesPoi
         {points.map((point, index) => {
           if (index % 2 !== 0 && index !== points.length - 1) return null;
           return (
-            <text key={`${point.label}-${index}`} x={x(index)} y={H - 8} textAnchor="middle" fill="#6B6258" fontSize="11" fontFamily="Outfit Variable, sans-serif">
+            <text key={`${point.label}-${index}`} x={x(index)} y={H - 8} textAnchor="middle" fill="#6F6A64" fontSize="11" fontFamily="Plus Jakarta Sans Variable, sans-serif">
               {point.year ? `${point.label} ${point.year.slice(2)}` : point.label}
             </text>
           );
@@ -94,18 +84,18 @@ export function TrajectoryChart({ points, compact = false }: { points: SeriesPoi
             className="flex-1 rounded-sm"
             style={{
               height: `${Math.max(8, (point.cash / cashMax) * 100)}%`,
-              background: point.forecast ? "#4A5D4E" : "#314036",
+              background: point.forecast ? "#1F6B4A" : "#141311",
               opacity: point.forecast ? 0.45 : 0.85,
             }}
           />
         ))}
       </div>
-      <figcaption className="flex flex-wrap gap-x-4 gap-y-1 text-[0.7rem] uppercase tracking-[0.16em] text-stone">
+      <figcaption className="flex flex-wrap gap-x-4 gap-y-1 text-[0.7rem] uppercase tracking-[0.16em] text-mist">
         <span className="inline-flex items-center gap-2">
-          <i className="inline-block h-[2px] w-5 bg-clay" /> Net worth
+          <i className="inline-block h-[2px] w-5 bg-ink" /> Net worth
         </span>
         <span className="inline-flex items-center gap-2">
-          <i className="inline-block h-2 w-2 bg-moss" /> Cashflow
+          <i className="inline-block h-2 w-2 bg-eucalyptus" /> Cashflow
         </span>
         <span>Dashed · sample forecast</span>
       </figcaption>
